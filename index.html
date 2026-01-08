@@ -1,852 +1,100 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Grupo Puigcerver | Urgencias y servicios programados para vivienda y local</title>
-  <meta name="description" content="Grupo Puigcerver: cerrajeria experta (Fichet, cierres inteligentes), persianas, arreglos del hogar y mantenimiento programado. Urgencias en Barcelones y Valles (~1h de radio) y visitas concertadas en Catalunya. Contacto directo y claro para vivienda y pequeno local." />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grupo Puigcerver – Cerrajería, Persianas y Seguridad 24 h</title>
+  <meta name="description" content="Grupo Puigcerver: cerrajería experta, persianas y automatismos, soldadura y seguridad de accesos. Urgencias 24 h y servicios programados en Rubí y área metropolitana de Barcelona.">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <nav class="topbar">
-    <div class="wrap topbar-inner">
-      <div class="topbar-row topbar-main">
-        <div class="topbar-brand">
-          <div class="logo small">GP</div>
-          <div class="topbar-brand-text">
-            <span class="brand-name">Grupo Puigcerver</span>
-          </div>
-        </div>
-        <div class="topbar-actions">
-          <div class="lang-dropdown">
-            <button id="lang-toggle" class="pill lang-toggle" aria-haspopup="true" aria-expanded="false">
-              <span id="lang-current-flag" aria-hidden="true">🇪🇸</span>
-              <span id="lang-current-label" class="sr-only">ES</span>
-            </button>
-            <div class="lang-menu" id="lang-menu" aria-label="Select language" hidden>
-              <button class="lang-option" data-lang="es" aria-label="Español"><span aria-hidden="true">🇪🇸</span><span class="sr-only">ES</span></button>
-              <button class="lang-option" data-lang="en" aria-label="English"><span aria-hidden="true">🇬🇧</span><span class="sr-only">EN</span></button>
-              <button class="lang-option" data-lang="fr" aria-label="Français"><span aria-hidden="true">🇫🇷</span><span class="sr-only">FR</span></button>
-              <button class="lang-option" data-lang="ca" aria-label="Català"><span aria-hidden="true">🇨🇦</span><span class="sr-only">CA</span></button>
-            </div>
-          </div>
-          <div class="cta inline topbar-cta">
-            <a class="btn primary iconic" id="cta-whatsapp" data-short="WA" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda%20con%20%5Btema%5D%20en%20%5Bzona%5D%2C%20urgencia%20%5Bhoy%2F48h%2Fprogramar%5D." target="_blank" rel="noopener"><span class="icon icon-wa" aria-hidden="true"></span><span class="btn-label" data-i18n="waCta">WhatsApp ahora</span></a>
-            <a class="btn iconic" data-short="Tel" href="tel:+34672737607"><span class="icon icon-phone" aria-hidden="true"></span><span class="btn-label" data-i18n="callCta">Llamar ahora</span></a>
-            <a class="btn iconic" id="cta-email" data-short="Mail" href="mailto:grupopuigcerver@gmail.com?subject=Presupuesto%20-%20Grupo%20Puigcerver&body=Hola%2C%0A%0ANecesito%20presupuesto%20para%3A%20%0AZona%3A%20%0APlazo%3A%20%0A%0AGracias."><span class="icon icon-mail" aria-hidden="true"></span><span class="btn-label" data-i18n="emailBudgetCta">Correo presupuesto</span></a>
-          </div>
-        </div>
+  <header>
+    <div class="brand">
+      <span class="logo">GP</span>
+      <span class="brand-name">Grupo Puigcerver</span>
+    </div>
+    <nav class="nav">
+      <a href="#beneficios">Por qué elegirnos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Urgencias y servicios programados: cerrajería, persianas y seguridad</h1>
+    <p>Atendemos urgencias en 30–60 min y programamos visitas para reformas ligeras y mantenimiento. Servicio honesto y transparente en Rubí y alrededores.</p>
+    <div class="cta-buttons">
+      <a class="cta" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda" target="_blank" rel="noopener">WhatsApp ahora</a>
+      <a class="cta secondary" href="tel:+34672737607">Llamar ahora</a>
+    </div>
+    <p class="contact-info">Teléfono y WhatsApp: +34 672 737 607 · Atención 24/7</p>
+  </section>
+
+  <section id="beneficios" class="section">
+    <h2>Por qué elegir Grupo Puigcerver</h2>
+    <ul class="benefits">
+      <li><strong>Proximidad y rapidez:</strong> somos locales de Rubí y llegamos en menos de una hora.</li>
+      <li><strong>Disponibilidad 24/7:</strong> atendemos urgencias y programamos visitas cualquier día del año.</li>
+      <li><strong>Precios claros:</strong> acordamos el importe antes de movernos; no hay sorpresas ni abusos.</li>
+      <li><strong>Experiencia en seguridad:</strong> instalamos cerraduras antibumping y cerraduras inteligentes, y reforzamos accesos.</li>
+      <li><strong>Servicios integrales:</strong> cerrajería, persianas y automatismos, soldadura, mantenimiento preventivo y asesoría.</li>
+    </ul>
+  </section>
+
+  <section id="servicios" class="section">
+    <h2>Servicios principales</h2>
+    <div class="service-grid">
+      <div class="service-item">
+        <h3>Cerrajería segura</h3>
+        <p>Aperturas sin destrozos, cambio de bombines, instalación de cerraduras inteligentes y refuerzos antibumping.</p>
       </div>
-      <div class="topbar-row topbar-nav">
-        <div class="topbar-links">
-          <a href="servicios.html" data-i18n="navServices">Servicios</a>
-          <a href="seguridad.html" data-i18n="navSecurity">Seguridad</a>
-          <a href="zona.html" data-i18n="navCoverage">Zona</a>
-          <a href="garantia.html" data-i18n="navGuarantee">Garantia</a>
-          <a href="contacto.html" data-i18n="navContact">Contacto</a>
-          <a href="blog/index.html" data-i18n="navBlog">Blog</a>
-        </div>
+      <div class="service-item">
+        <h3>Persianas y automatismos</h3>
+        <p>Persianas de hogar y local, motores, guías, equilibrado y sistemas antiokupa. Automación de cierres comerciales.</p>
+      </div>
+      <div class="service-item">
+        <h3>Mantenimiento y soldadura</h3>
+        <p>Planes de mantenimiento preventivo, checklist de seguridad, rejas y estructuras metálicas a medida.</p>
       </div>
     </div>
-  </nav>
+  </section>
 
-    <main class="wrap">
-    <section class="card highlight hero">
-      <div class="label" data-i18n="heroLabel">Servicios para hogar y local</div>
-      <h1 class="hero-title" data-i18n="heroTitle">Urgencias y visitas programadas: cerrajeria, persianas y arreglos del hogar.</h1>
-      <p class="lede" data-i18n="heroText">Urgencias en 30-60 min y agenda clara para reformas ligeras. Llama al 672 737 607 o escribe por WhatsApp ahora.</p>
-      <div class="cta inline hero-cta">
-        <a class="btn primary iconic" id="cta-whatsapp-hero" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda%20con%20%5Btema%5D%20en%20%5Bzona%5D%2C%20urgencia%20%5Bhoy%2F48h%2Fprogramar%5D." target="_blank" rel="noopener"><span class="icon icon-wa" aria-hidden="true"></span><span class="btn-label" data-i18n="waCta">WhatsApp ahora</span></a>
-        <a class="btn iconic" href="tel:+34672737607"><span class="icon icon-phone" aria-hidden="true"></span><span class="btn-label" data-i18n="callCta">Llamar ahora</span></a>
-      </div>
-      <p class="mini hero-contact" data-i18n="heroContact">+34 672 737 607 - WhatsApp y telefono directo</p>
-      <p class="micro hero-note" data-i18n="heroNote">Horarios y radio aprox. 60 km; fuera, previa confirmacion.</p>
-    </section>
+  <section id="proceso" class="section">
+    <h2>Cómo trabajamos</h2>
+    <ol class="process">
+      <li><strong>Contacto:</strong> envíanos un mensaje de WhatsApp o llámanos explicando el problema y tu zona.</li>
+      <li><strong>Diagnóstico y precio:</strong> valoramos tu caso con fotos y cerramos un precio y horario.</li>
+      <li><strong>Intervención puntual:</strong> llegamos a la hora acordada y resolvemos el problema sin sorpresas.</li>
+      <li><strong>Garantía y soporte:</strong> entregamos factura con garantía y estamos disponibles para cualquier duda posterior.</li>
+    </ol>
+  </section>
 
-    <section class="card" id="atajos">
-      <div class="label" data-i18n="quickLabel">Decide en 10s</div>
-      <h2 data-i18n="quickTitle">Elige hogar, local o seguridad y escribe directo.</h2>
-      <ul class="grid quick-grid">
-        <li>
-          <strong data-i18n="quickHomeTitle">Arreglos y ajustes del hogar</strong>
-          <span data-i18n="quickHomeText">Persianas domesticas, fontaneria esencial y acabados diarios sin obra grande.</span>
-          <div class="cta inline">
-            <a class="btn tiny iconic" data-prefill="quickHomeWa" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda%20con%20%5Btema%5D%20en%20%5Bzona%5D%2C%20urgencia%20%5Bhoy%2F48h%2Fprogramar%5D." target="_blank" rel="noopener"><span class="icon icon-wa" aria-hidden="true"></span><span class="btn-label" data-i18n="waCta">WhatsApp ahora</span></a>
-          </div>
-        </li>
-        <li>
-          <strong data-i18n="quickBizTitle">Persianas de local y automatismos</strong>
-          <span data-i18n="quickBizText">Cierres comerciales, motores, guias y equilibrado para abrir o cerrar sin fallos.</span>
-          <div class="cta inline">
-            <a class="btn tiny iconic" data-prefill="quickBizWa" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda%20con%20%5Btema%5D%20en%20%5Bzona%5D%2C%20urgencia%20%5Bhoy%2F48h%2Fprogramar%5D." target="_blank" rel="noopener"><span class="icon icon-wa" aria-hidden="true"></span><span class="btn-label" data-i18n="waCta">WhatsApp ahora</span></a>
-          </div>
-        </li>
-        <li>
-          <strong data-i18n="quickSecureTitle">Seguridad y refuerzos</strong>
-          <span data-i18n="quickSecureText">Cerrajeria segura, rejas, refuerzos y revisiones rapidas para vivienda o local.</span>
-          <div class="cta inline">
-            <a class="btn tiny iconic" data-prefill="quickSecureWa" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda%20con%20%5Btema%5D%20en%20%5Bzona%5D%2C%20urgencia%20%5Bhoy%2F48h%2Fprogramar%5D." target="_blank" rel="noopener"><span class="icon icon-wa" aria-hidden="true"></span><span class="btn-label" data-i18n="waCta">WhatsApp ahora</span></a>
-          </div>
-        </li>
-      </ul>
-    </section>
+  <section id="testimonios" class="section">
+    <h2>Testimonios de clientes</h2>
+    <div class="testimonial">
+      <p>“Llamé a Grupo Puigcerver por un problema con la persiana de mi comercio. Llegaron en 40 minutos y la repararon sin tener que cerrar el negocio. Trato impecable y precio justo.”</p>
+      <cite>— Anna, propietaria de tienda en Rubí</cite>
+    </div>
+    <div class="testimonial">
+      <p>“Necesitaba reforzar las cerraduras de la comunidad y nos asesoraron sobre las mejores opciones. Instalación rápida y profesional.”</p>
+      <cite>— Josep, presidente de comunidad</cite>
+    </div>
+  </section>
 
-    <section class="card" id="resumen">
-      <div class="label" data-i18n="summaryLabel">Servicios principales</div>
-      <h2 data-i18n="summaryTitle">Resolviendo urgencias, visitas programadas y seguridad con estructura clara.</h2>
-      <ul class="grid">
-        <li><strong data-i18n="summaryItem1Title">Urgencias y cerrajeria segura</strong><span data-i18n="summaryItem1Text">Aperturas razonables, bombines Fichet/multipunto, cerraduras inteligentes y refuerzos limpios.</span></li>
-        <li><strong data-i18n="summaryItem2Title">Persianas y automatismos</strong><span data-i18n="summaryItem2Text">Persianas de hogar y local: motores, guias, equilibrado, antiokupa y puesta a punto.</span></li>
-        <li><strong data-i18n="summaryItem3Title">Mantenimiento y seguridad</strong><span data-i18n="summaryItem3Text">Checklist de riesgos, ajustes preventivos, rejas y plan de mejoras por niveles.</span></li>
-      </ul>
-      <div class="cta inline">
-        <a class="btn" href="servicios.html" data-i18n="summaryServicesCta">Ver servicios</a>
-        <a class="btn" href="seguridad.html" data-i18n="summarySecurityCta">Ver seguridad</a>
-        <a class="btn primary" data-prefill="scheduledWa" href="https://wa.me/34672737607" target="_blank" rel="noopener" data-i18n="summaryScheduleCta">Planificar visita</a>
-      </div>
-    </section>
+  <section id="contacto" class="section">
+    <h2>Contacto y cobertura</h2>
+    <p>Atendemos en Rubí, Terrassa, Sant Cugat y un radio aproximado de 60 km en el Vallès y Barcelonès. Para zonas fuera del radio confirmamos disponibilidad y desplazamiento.</p>
+    <p>Envíanos un mensaje por WhatsApp o llámanos para contar tu caso. También puedes escribir a <a href="mailto:grupopuigcerver@gmail.com">grupopuigcerver@gmail.com</a>.</p>
+    <div class="cta-buttons">
+      <a class="cta" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="cta secondary" href="tel:+34672737607">Llamar</a>
+    </div>
+  </section>
 
-    <section class="card" id="cobertura">
-      <div class="label" data-i18n="coverageLabel">Zona de trabajo</div>
-      <h2 data-i18n="coverageTitle">Urgencias en Barcelones y alrededores; agenda en el resto.</h2>
-      <p data-i18n="coverageText">
-        Llegamos en 30-60 min aprox dentro de un radio urgente de ~60 km desde Valles Occidental hacia Barcelones. Fuera de ahi, confirmamos por adelantado antes de movernos.
-      </p>
-      <div class="note" data-i18n="coverageNote">
-        No somos una tienda de magia: haremos todo lo posible, pero no hacemos milagros. El desplazamiento no es gratuito y podemos pedir pago previo. Somos serios: vamos cuando es viable y el cliente cumple; asi evitamos malos servicios y clientes toxicos.
-      </div>
-      <div class="cta inline">
-        <a class="btn" href="zona.html" data-i18n="navCoverage">Ver zona</a>
-        <a class="btn primary" href="tel:+34672737607" data-i18n="callCta">Llamar ahora</a>
-      </div>
-    </section>
-
-    <section class="card" id="proceso">
-      <div class="label" data-i18n="processLabel">Metodo</div>
-      <h2 data-i18n="processTitle">Tres pasos y precio claro</h2>
-      <ul class="grid">
-        <li><strong data-i18n="processStep1Title">Contacto con contexto</strong><span data-i18n="processStep1Text">Zona y 2 fotos por WhatsApp para afinar alcance y urgencia.</span></li>
-        <li><strong data-i18n="processStep2Title">Diagnostico rapido</strong><span data-i18n="processStep2Text">Confirmamos si es urgente o programado y damos precio cerrado.</span></li>
-        <li><strong data-i18n="processStep3Title">Agenda y seguimiento</strong><span data-i18n="processStep3Text">Hora comprometida, aviso si hay cambios y factura con garantia.</span></li>
-      </ul>
-      <div class="cta inline">
-        <a class="btn primary" href="contacto.html" data-i18n="processCta">Ver instrucciones de contacto</a>
-      </div>
-    </section>
-
-    <section class="card" id="blog">
-      <div class="label" data-i18n="blogLabel">Blog y casos reales</div>
-      <h2 data-i18n="blogTitle">Articulos claros con trabajos recientes, guias y zonas.</h2>
-      <p data-i18n="blogIntro">Piezas cortas con fechas, precios orientativos y checklist para decidir sin perder tiempo. Entra por tema y ahorras mensajes.</p>
-      <ul class="grid blog-grid">
-        <li>
-          <strong data-i18n="blogCard1Title">Casos recientes de cerrajeria y persianas</strong>
-          <span data-i18n="blogCard1Text">Fechas reales 2025 con resultados y CTA listos.</span>
-          <a class="btn tiny" href="blog/index.html#casos-cerrajeria" data-i18n="blogReadMore">Leer articulo</a>
-        </li>
-        <li>
-          <strong data-i18n="blogCard2Title">Guias hogar y locales</strong>
-          <span data-i18n="blogCard2Text">Pasos accionables para persianas, fontaneria y cierres automaticos.</span>
-          <a class="btn tiny" href="blog/index.html#hogar" data-i18n="blogReadMore">Leer articulo</a>
-        </li>
-        <li>
-          <strong data-i18n="blogCard3Title">Por zonas: Barcelona, Valles, costa</strong>
-          <span data-i18n="blogCard3Text">Trabajo y prevencion segun barrio, clima y tipo de finca.</span>
-          <a class="btn tiny" href="blog/index.html#barcelona" data-i18n="blogReadMore">Leer articulo</a>
-        </li>
-      </ul>
-      <div class="cta inline">
-        <a class="btn" href="blog/index.html" data-i18n="navBlog">Ir al blog</a>
-        <a class="btn primary" href="index.html#contacto" data-i18n="blogCta">Quiero planificar visita</a>
-      </div>
-    </section>
-
-    <section class="card" id="contacto">
-      <h2 data-i18n="respondTitle">Para responder rapido</h2>
-      <p class="mini" data-i18n="respondText">Envia por WhatsApp: 1) Que ocurre (1 frase), 2) Zona, 3) Urgencia (hoy / 48h / programar), 4) 2 fotos si es posible.</p>
-      <div class="cta inline">
-        <a class="btn primary" id="cta-whatsapp-prep" data-prefill="waPrefill" href="https://wa.me/34672737607?text=Hola%20Grupo%20Puigcerver%2C%20necesito%20ayuda%20con%20%5Btema%5D%20en%20%5Bzona%5D%2C%20urgencia%20%5Bhoy%2F48h%2Fprogramar%5D." target="_blank" rel="noopener" data-i18n="waPrepared">Enviar mensaje preparado</a>
-        <a class="btn" href="contacto.html" data-i18n="navContact">Contacto</a>
-      </div>
-    </section>
-
-    <section class="card" id="garantia">
-      <div class="label" data-i18n="guaranteeLabel">Garantia</div>
-      <h2 data-i18n="guaranteeShortTitle">Garantia y soporte</h2>
-      <p data-i18n="guaranteeShortText">Formulario completo en la pagina de garantia para adjuntar factura y detalle. Respuesta sin rodeos.</p>
-      <div class="cta inline">
-        <a class="btn primary" href="garantia.html" data-i18n="guaranteeShortCta">Ir a garantia</a>
-        <a class="btn" href="mailto:grupopuigcerver@gmail.com?subject=Garantia%20-%20Grupo%20Puigcerver" data-i18n="emailCta">Enviar email</a>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <p>&copy; <span id="y"></span> Grupo Puigcerver &middot; +34 672 737 607 &middot; grupopuigcerver@gmail.com</p>
-    </footer>
-  </main>
-
-
-  <script>
-    const translations = {
-      es: {
-        heroLabel: "Servicios para hogar y local",
-        heroTitle: "Urgencias y visitas programadas: cerrajeria, persianas y arreglos del hogar.",
-        heroText: "Urgencias en 30-60 min y agenda clara para reformas ligeras. Llama al 672 737 607 o escribe por WhatsApp ahora.",
-        heroContact: "+34 672 737 607 - WhatsApp y telefono directo",
-        heroNote: "Horarios y radio aprox. 60 km; fuera, previa confirmacion.",
-        quickLabel: "Decide en 10s",
-        quickTitle: "Elige hogar, local o seguridad y escribe directo.",
-        quickHomeTitle: "Arreglos y ajustes del hogar",
-        quickHomeText: "Persianas domesticas, fontaneria esencial y acabados diarios sin obra grande.",
-        quickBizTitle: "Persianas de local y automatismos",
-        quickBizText: "Cierres comerciales, motores, guias y equilibrado para abrir o cerrar sin fallos.",
-        quickSecureTitle: "Seguridad y refuerzos",
-        quickSecureText: "Cerrajeria segura, rejas, refuerzos y revisiones rapidas para vivienda o local.",
-        summaryLabel: "Servicios principales",
-        summaryTitle: "Resolviendo urgencias, visitas programadas y seguridad con estructura clara.",
-        summaryItem1Title: "Urgencias y cerrajeria segura",
-        summaryItem1Text: "Aperturas razonables, bombines Fichet/multipunto, cerraduras inteligentes y refuerzos limpios.",
-        summaryItem2Title: "Persianas y automatismos",
-        summaryItem2Text: "Persianas de hogar y local: motores, guias, equilibrado, antiokupa y puesta a punto.",
-        summaryItem3Title: "Mantenimiento y seguridad",
-        summaryItem3Text: "Checklist de riesgos, ajustes preventivos, rejas y plan de mejoras por niveles.",
-        summaryServicesCta: "Ver servicios",
-        summarySecurityCta: "Ver seguridad",
-        summaryScheduleCta: "Planificar visita",
-        lockLabel: "Cerrajeria experta",
-        lockTitle: "Fichet, cierres inteligentes y conversiones segun tu puerta.",
-        lockText: "Somos cerrajeros y tecnicos en cierres especiales: Fichet, escudos, multipunto, cerraduras mecanicas y, si aporta, inteligentes. Hacemos aperturas razonables, cambios de bombin, conversiones limpias y refuerzos sin inventos raros.",
-        lockItem1: "Especialista Fichet y multipunto",
-        lockItem1Text: "Ajustes finos, conversiones y reemplazos sin destrozar marcos.",
-        lockItem2: "Cerraduras, escudos y electronica opcional",
-        lockItem2Text: "Reforzamos cerraduras mecanicas, escudos y, cuando aporta, montamos modelos llave+app bien configurados.",
-        lockItem3: "Comunidades y accesos",
-        lockItem3Text: "Bombines igualados, llaveros controlados y mantenimiento.",
-        lockItem4: "Urgente o programado",
-        lockItem4Text: "Aperturas razonables y refuerzos sin obra grande.",
-        lockCta: "Quiero un cerrajero experto",
-        lockWa: "Hola Grupo Puigcerver, cerrajeria en [zona]: Fichet/multipunto/inteligente/comunidad. Urgencia [hoy/48h/programar].",
-        scheduledLabel: "Servicios programados",
-        scheduledTitle: "Arreglos del hogar y mantenimiento sin prisa y sin sorpresas.",
-        scheduledText: "Planifica cita para persianas domesticas, fontaneria esencial, ajustes de puertas y revisiones preventivas. Trabajo limpio, precio cerrado y horarios realistas.",
-        scheduledItem1: "Arreglos de la casa",
-        scheduledItem1Text: "Persianas domesticas, fontaneria leve y ajustes de carpinteria.",
-        scheduledItem2: "Locales y persianas",
-        scheduledItem2Text: "Motores, guias y equilibrado de cierres comerciales sin parar tu actividad.",
-        scheduledItem3: "Revisiones preventivas",
-        scheduledItem3Text: "Checklist rapido de accesos, cierres y puntos debiles para evitar urgencias.",
-        scheduledCta: "Planificar visita",
-        tagline: "Servicios generales para vivienda y pequeño local, con trato directo y claridad.",
-        coverageLabel: "Zona de trabajo",
-        coverageTitle: "Urgencias en Barcelones y alrededores; agenda en el resto.",
-        coverageText: "Llegamos en 30-60 min dentro de un radio aproximado de 60 km desde Valles Occidental hacia Barcelones.",
-        coverageNote: "Fuera de ese radio confirmamos disponibilidad y coste de desplazamiento antes de salir.",
-        processLabel: "Metodo",
-        processTitle: "Te respondemos, fijamos precio y hora sin rodeos",
-        processStep1Title: "Contacto con contexto",
-        processStep1Text: "Zona y 2 fotos por WhatsApp para medir urgencia y materiales.",
-        processStep2Title: "Diagnostico y precio cerrado",
-        processStep2Text: "Confirmamos en minutos si es urgente o cita y cerramos importe antes de movernos.",
-        processStep3Title: "Hora comprometida y seguimiento",
-        processStep3Text: "Llegamos en la franja pactada, avisamos si hay cambio y dejamos factura con garantia.",
-        processCta: "Ver instrucciones de contacto",
-        whatTitle: "Servicios clave para vivienda y local",
-        whatText: "Nos desplazamos (no gratuito), evaluamos contigo y damos presupuesto cerrado sin sorpresas. Trabajamos con calma y oficio para entregar bien a la primera; queremos terminar pronto sin sacrificar calidad. Nada se hace sin precio pactado: cuidamos al cliente, a la empresa y al equipo.",
-        item1Title: "Urgencias y cerrajeria segura",
-        item1Text: "Accesos, aperturas razonables, Fichet/multipunto, cerraduras inteligentes, rejas, escudos, CCTV y estudios de vulnerabilidades.",
-        item2Title: "Soldadura y refuerzos",
-        item2Text: "Refuerzos metalicos, ajustes y fijaciones en puertas, rejas y estructuras.",
-        item3Title: "Persianas de local y automatismos",
-        item3Text: "Reparacion, guias, motores, equilibrado y puesta a punto de cierres comerciales.",
-        item4Title: "Persianas domesticas y domotica",
-        item4Text: "Cintas, ejes, motores y configuracion simple de mando o app.",
-        item5Title: "Fontaneria esencial",
-        item5Text: "Fugas leves, llaves, desagues y elementos de paso, sin sorpresas.",
-        item6Title: "Reformas y arreglos del hogar",
-        item6Text: "Pequeñas reformas, ajustes de carpinteria y acabados diarios con buen trato.",
-        respondTitle: "Para responder rapido",
-        respondText: "Envia por WhatsApp: 1) Que ocurre (1 frase), 2) Zona, 3) Urgencia (hoy / 48h / programar), 4) 2 fotos si es posible.",
-        tag1: "Trucos de mantenimiento",
-        tag2: "Bricolaje basico",
-        tag3: "Seguridad en casa",
-        tag4: "Reparaciones y reformas ligeras",
-        tag5: "Zonas con poca oferta",
-        callCta: "Llamar ahora",
-        navGuarantee: "Garantia",
-        emailBudgetCta: "Correo presupuesto",
-        waCta: "WhatsApp ahora",
-        waPrepared: "Enviar mensaje preparado",
-        emailCta: "Enviar email",
-        waPrefill: "Hola Grupo Puigcerver, necesito ayuda con [tema] en [zona], urgencia [hoy/48h/programar].",
-        scheduledWa: "Hola Grupo Puigcerver, quiero planificar visita en [zona] para persianas/fontaneria/ajustes. Dia preferido [fecha], franja [manana/tarde].",
-        quickHomeWa: "Hola Grupo Puigcerver, arreglo del hogar en [zona]: persianas/fugas/ajustes. Urgencia [hoy/48h/programar].",
-        quickBizWa: "Hola Grupo Puigcerver, persiana de local o automatismo en [zona]. Urgencia [hoy/48h/programar].",
-        quickSecureWa: "Hola Grupo Puigcerver, seguridad y refuerzos en [zona]: puertas/rejas/cerraduras. Urgencia [hoy/48h/programar].",
-        guaranteeLabel: "Garantia",
-        guaranteeTitle: "Envia factura y detalle para tu garantia.",
-        guaranteeText: "Adjunta la factura y describe el problema para que podamos responder rapido.",
-        guaranteeShortTitle: "Garantia y soporte",
-        guaranteeShortText: "Formulario completo en la pagina de garantia para adjuntar factura y detalle. Respuesta sin rodeos.",
-        guaranteeShortCta: "Ir a garantia",
-        gNameLabel: "Nombre",
-        gEmailLabel: "Email",
-        gPhoneLabel: "Telefono",
-        gInvoiceLabel: "Factura o referencia",
-        gDetailsLabel: "Detalle",
-        gFileNote: "Adjunta la factura al email que se abrira tras enviar.",
-        gSubmit: "Enviar garantia",
-        blogLabel: "Blog y casos reales",
-        blogTitle: "Articulos claros con trabajos recientes, guias y zonas.",
-        blogIntro: "Casos y guias cortas con precios orientativos y pasos claros. Entra por tema y decide rapido.",
-        blogCard1Title: "Casos recientes de cerrajeria y persianas",
-        blogCard1Text: "Fechas 2025 con antes/despues y solucion aplicada.",
-        blogCard2Title: "Guias hogar y locales",
-        blogCard2Text: "Pasos accionables para persianas, fontaneria y cierres automaticos.",
-        blogCard3Title: "Por zonas: Barcelona, Valles, costa",
-        blogCard3Text: "Trabajo y prevencion segun barrio, clima y tipo de finca.",
-        blog1Title: "Guia hogar: persianas y fontaneria",
-        blog1Text: "Soluciones tipicas en pisos y casas: cintas, ejes, fugas leves y puertas interiores.",
-        blog2Title: "Locales y cierres automaticos",
-        blog2Text: "Motores, guias, antiokupa y equilibrado para abrir y cerrar sin sustos.",
-        blog3Title: "Seguridad y refuerzos",
-        blog3Text: "Checklist de vulnerabilidades, escudos y rejas sin obra grande.",
-        blog4Title: "Por zonas: Barcelona, Valles, costa",
-        blog4Text: "Casos reales y prevencion segun barrio, clima y tipo de finca.",
-        blogReadMore: "Leer articulo",
-        blogCta: "Quiero planificar visita",
-        securityLabel: "Seguridad preventiva",
-        securityTitle: "Evaluamos tu inmueble y cerramos brechas de seguridad.",
-        securityText: "Revisamos accesos, cierres y rutinas para detectar puntos vulnerables antes de que den problemas. Entregamos un plan concreto con refuerzos, domotica simple y buenas practicas para vivienda o local.",
-        securityItem1: "Diagnostico en sitio",
-        securityItem1Text: "Inspeccion de puertas, persianas, rejas, cerraduras y accesos secundarios.",
-        securityItem2: "Refuerzos sin obras grandes",
-        securityItem2Text: "Escudos, cerrajeria segura, sensores discretos y automatismos basicos.",
-        securityItem3: "Plan por niveles",
-        securityItem3Text: "Prioridades por riesgo y presupuesto, con acciones inmediatas y seguimiento.",
-        securityCta: "Pedir revision de seguridad",
-        securityWaPrefill: "Hola Grupo Puigcerver, quiero una revision de seguridad en [zona]: accesos, persianas y cerraduras."
-      },
-      en: {
-        heroLabel: "Home and business services",
-        heroTitle: "Urgent and scheduled: locksmith, shutters, and home fixes in the Barcelona area.",
-        heroText: "Emergencies in 30-60 min and clear scheduling for light refurb. Call 672 737 607 or message on WhatsApp now.",
-        heroContact: "+34 672 737 607 - WhatsApp and direct call",
-        heroNote: "Approx. 60 km radius; beyond that, confirm in advance.",
-        quickLabel: "Decide in 10s",
-        quickTitle: "Pick home, business or security and message us.",
-        quickHomeTitle: "Home repairs and tune-ups",
-        quickHomeText: "Home shutters, essential plumbing, and daily fixes without major works.",
-        quickBizTitle: "Shop shutters and automation",
-        quickBizText: "Commercial shutters, motors, guides, and balancing to open and close smoothly.",
-        quickSecureTitle: "Security and reinforcements",
-        quickSecureText: "Secure locksmith, grills, reinforcements, and quick checks for home or shop.",
-        summaryLabel: "Core services",
-        summaryTitle: "Handling emergencies, scheduled visits, and security with a clear flow.",
-        summaryItem1Title: "Emergency and secure locksmith",
-        summaryItem1Text: "Careful openings, Fichet/multipoint cylinders, smart locks, and clean reinforcements.",
-        summaryItem2Title: "Shutters and automation",
-        summaryItem2Text: "Home and shop shutters: motors, guides, balancing, anti-occupation setup.",
-        summaryItem3Title: "Maintenance and security",
-        summaryItem3Text: "Risk checklist, preventive tweaks, grills, and phased improvements.",
-        summaryServicesCta: "View services",
-        summarySecurityCta: "Security detail",
-        summaryScheduleCta: "Plan a visit",
-        lockLabel: "Expert locksmith",
-        lockTitle: "Fichet, smart locks, and conversions tailored to your door.",
-        lockText: "We are locksmiths for special locks: Fichet, shields, multipoint, solid mechanical locks and, when useful, smart locks. We handle clean openings, cylinder swaps, conversions, and reinforcements without gimmicks.",
-        lockItem1: "Fichet and multipoint specialist",
-        lockItem1Text: "Precise adjustments, conversions, and replacements without damaging frames.",
-        lockItem2: "Locks, shields, and optional smart tech",
-        lockItem2Text: "Strengthen mechanical locks and shields; add key+app models only when they add value and are set up safely.",
-        lockItem3: "Communities and shared access",
-        lockItem3Text: "Keyed alike cylinders, controlled keychains, and maintenance plans.",
-        lockItem4: "Emergency or scheduled",
-        lockItem4Text: "Reasonable openings and reinforcements without heavy works.",
-        lockCta: "I need an expert locksmith",
-        lockWa: "Hi Grupo Puigcerver, locksmith in [area]: Fichet/multipoint/smart/community. Urgency [today/48h/scheduled].",
-        scheduledLabel: "Scheduled services",
-        scheduledTitle: "Home fixes and maintenance with a booked visit.",
-        scheduledText: "Book a slot for home shutters, essential plumbing, door tweaks, and preventive reviews. Clean work, clear timing, fixed pricing.",
-        scheduledItem1: "Home repair bundle",
-        scheduledItem1Text: "Domestic shutters, small leaks, and carpentry touch-ups.",
-        scheduledItem2: "Business shutters and motors",
-        scheduledItem2Text: "Motors, guides, balancing, and anti-occupation measures without stopping operations.",
-        scheduledItem3: "Preventive checks",
-        scheduledItem3Text: "Quick checklist of access points, shutters, and weak spots to avoid emergencies.",
-        scheduledCta: "Plan a visit",
-        tagline: "General services for homes and small venues with clear, direct support.",
-        coverageLabel: "Service area",
-        coverageTitle: "Emergencies around Barcelona; scheduled elsewhere.",
-        coverageText: "We arrive in about 30-60 min within ~60 km from Valles Occidental toward Barcelona.",
-        coverageNote: "Beyond that radius we confirm availability and travel cost before moving.",
-        processLabel: "Method",
-        processTitle: "Fast answer, fixed price, committed time",
-        processStep1Title: "Context first",
-        processStep1Text: "Send area and 2 photos by WhatsApp to size urgency and materials.",
-        processStep2Title: "Diagnosis + fixed price",
-        processStep2Text: "We confirm emergency vs scheduled and lock price before moving.",
-        processStep3Title: "Committed slot and follow-up",
-        processStep3Text: "We arrive in the agreed window, update if anything shifts, invoice with warranty.",
-        processCta: "See contact instructions",
-        whatTitle: "Core services for home and business",
-        whatText: "We come over (travel is billed), assess together, and give a clear fixed quote. We work calmly and well to get it right the first time; we aim to finish promptly without sacrificing quality. Nothing gets done without an agreed price: we protect the client, the company, and our crew.",
-        item1Title: "Emergencies and secure locksmith",
-        item1Text: "Access, reasonable openings, Fichet/multipoint, smart locks, grills, shields, CCTV setups, and vulnerability reviews.",
-        item2Title: "Welding and reinforcement",
-        item2Text: "Metal reinforcements, adjustments, and fixings on doors, grills, and structures.",
-        item3Title: "Shop shutters and automation",
-        item3Text: "Repair, guides, motors, balancing, and tune-up of commercial shutters.",
-        item4Title: "Home shutters and simple domotics",
-        item4Text: "Belts, shafts, motors, and basic remote or app setup.",
-        item5Title: "Essential plumbing",
-        item5Text: "Minor leaks, valves, drains, and flow components without surprises.",
-        item6Title: "Home fixes and light refurb",
-        item6Text: "Small refurbishments, carpentry tweaks, and daily finishing with good care.",
-        respondTitle: "For a quick reply",
-        respondText: "Send via WhatsApp: 1) What happened (1 line), 2) Area, 3) Urgency (today / 48h / scheduled), 4) 2 photos if you can.",
-        tag1: "Maintenance tips",
-        tag2: "Basic DIY",
-        tag3: "Home safety",
-        tag4: "Light repairs and upgrades",
-        tag5: "Low-competition areas",
-        callCta: "Call now",
-        navGuarantee: "Warranty",
-        emailBudgetCta: "Email quote",
-        waCta: "WhatsApp now",
-        waPrepared: "Send prepared message",
-        emailCta: "Send email",
-        waPrefill: "Hi Grupo Puigcerver, I need help with [topic] in [area], urgency [today/48h/scheduled].",
-        scheduledWa: "Hi Grupo Puigcerver, I want to schedule a visit in [area] for shutters/plumbing/adjustments. Preferred day [date], time [morning/afternoon].",
-        quickHomeWa: "Hi Grupo Puigcerver, home repair in [area]: shutters/leaks/adjustments. Urgency [today/48h/scheduled].",
-        quickBizWa: "Hi Grupo Puigcerver, shop shutter or automation in [area]. Urgency [today/48h/scheduled].",
-        quickSecureWa: "Hi Grupo Puigcerver, security and reinforcements in [area]: doors/grills/locks. Urgency [today/48h/scheduled].",
-        guaranteeLabel: "Warranty",
-        guaranteeTitle: "Send invoice and details for your warranty.",
-        guaranteeText: "Attach the invoice and describe the issue so we can follow up quickly.",
-        guaranteeShortTitle: "Warranty and support",
-        guaranteeShortText: "Use the warranty page to attach invoice and details. Straightforward follow-up.",
-        guaranteeShortCta: "Go to warranty",
-        gNameLabel: "Name",
-        gEmailLabel: "Email",
-        gPhoneLabel: "Phone",
-        gInvoiceLabel: "Invoice or reference",
-        gDetailsLabel: "Details",
-        gFileNote: "Attach the invoice to the email that opens after sending.",
-        gSubmit: "Send warranty",
-        blogLabel: "Blog and real cases",
-        blogTitle: "Clear articles with recent jobs, guides, and areas.",
-        blogIntro: "Short cases and guides with dates, indicative pricing, and steps so you decide fast.",
-        blogCard1Title: "Recent locksmith and shutter cases",
-        blogCard1Text: "2025 jobs with before/after and the fix applied.",
-        blogCard2Title: "Guides for homes and shops",
-        blogCard2Text: "Actionable steps for shutters, plumbing, and automated doors.",
-        blogCard3Title: "By area: Barcelona, Valles, coast",
-        blogCard3Text: "Work and prevention by district, weather, and building type.",
-        blog1Title: "Home guide: shutters and plumbing",
-        blog1Text: "Typical fixes in flats and houses: belts, shafts, minor leaks, and interior doors.",
-        blog2Title: "Shops and automatic shutters",
-        blog2Text: "Motors, guides, anti-occupation measures, and balancing for smooth openings.",
-        blog3Title: "Security and reinforcements",
-        blog3Text: "Vulnerability checklist, shields, and grills without major works.",
-        blog4Title: "By area: Barcelona, Valles, coast",
-        blog4Text: "Real cases and prevention by district, climate, and building type.",
-        blogReadMore: "Read article",
-        blogCta: "Plan a visit",
-        securityLabel: "Preventive security",
-        securityTitle: "We assess your property and close security gaps.",
-        securityText: "We review access points, shutters, and routines to spot vulnerabilities before they fail. We deliver a clear plan with reinforcements, simple smart controls, and good practices for homes or shops.",
-        securityItem1: "On-site diagnosis",
-        securityItem1Text: "Inspect doors, shutters, grills, locks, and secondary entries.",
-        securityItem2: "Reinforcement without heavy works",
-        securityItem2Text: "Shields, secure locks, discreet sensors, and basic automation.",
-        securityItem3: "Layered plan",
-        securityItem3Text: "Priorities by risk and budget, with quick wins and follow-up.",
-        securityCta: "Request security review",
-        securityWaPrefill: "Hi Grupo Puigcerver, I want a security review in [area]: access, shutters, and locks."
-      },
-      fr: {
-        heroLabel: "Habitat et commerce",
-        heroTitle: "Urgences et visites programmees: serrurerie, rideaux et petits travaux du foyer.",
-        heroText: "Urgences en 30-60 min et planning clair pour les finitions legeres. Appelez le 672 737 607 ou ecrivez sur WhatsApp maintenant.",
-        heroContact: "+34 672 737 607 - WhatsApp et appel direct",
-        heroNote: "Rayon env. 60 km; au-dela, confirmation prealable.",
-        quickLabel: "Decider en 10s",
-        quickTitle: "Choisissez foyer, commerce ou securite et ecrivez direct.",
-        quickHomeTitle: "Reparations et reglages du foyer",
-        quickHomeText: "Volets domestiques, plomberie essentielle et finitions quotidiennes sans gros travaux.",
-        quickBizTitle: "Rideaux de commerce et automatismes",
-        quickBizText: "Fermetures commerciales, moteurs, glissieres et equilibrage pour ouvrir sans soucis.",
-        quickSecureTitle: "Securite et renforts",
-        quickSecureText: "Serrurerie sure, grilles, renforts et controles rapides pour logement ou commerce.",
-        summaryLabel: "Services principaux",
-        summaryTitle: "Urgences, visites programmees et securite avec un parcours clair.",
-        summaryItem1Title: "Depannages et serrurerie securisee",
-        summaryItem1Text: "Ouvertures raisonables, cylindres Fichet/multipoint, serrures connectees et renforts propres.",
-        summaryItem2Title: "Rideaux et automatisation",
-        summaryItem2Text: "Volets maison et commerce: moteurs, glissieres, equilibrage, anti-intrusion.",
-        summaryItem3Title: "Maintenance et securite",
-        summaryItem3Text: "Checklist de risques, reglages preventifs, grilles et plan par paliers.",
-        summaryServicesCta: "Voir services",
-        summarySecurityCta: "Voir securite",
-        summaryScheduleCta: "Planifier une visite",
-        lockLabel: "Serrurerie experte",
-        lockTitle: "Fichet, serrures connectees et conversions selon ta porte.",
-        lockText: "Serruriers sur fermetures speciales : Fichet, blindeurs, multipoints, serrures mecaniques robustes et, si utile, connectees. Ouvertures propres, changement de cylindres, conversions et renforts sans artifices.",
-        lockItem1: "Specialiste Fichet et multipoint",
-        lockItem1Text: "Reglages precis, conversions et remplacements sans abimer le dormant.",
-        lockItem2: "Serrures, blindeurs et techno optionnelle",
-        lockItem2Text: "On renforce les serrures mecaniques et blindeurs; on ajoute du cle+appli seulement si ca apporte et on le configure correctement.",
-        lockItem3: "Coproprietes et acces partages",
-        lockItem3Text: "Cylindres s'entrouvrant, clefs controlees et maintenance.",
-        lockItem4: "Urgent ou programme",
-        lockItem4Text: "Ouvertures raisonnables et renforts sans gros travaux.",
-        lockCta: "Je veux un serrurier expert",
-        lockWa: "Bonjour Grupo Puigcerver, besoin de serrurerie a [zone] : Fichet/multipoint/connectee/copro. Urgence [aujourd'hui/48h/programme].",
-        scheduledLabel: "Services planifies",
-        scheduledTitle: "Travaux du foyer et maintenance sur rendez-vous.",
-        scheduledText: "Planifiez un passage pour volets domestiques, plomberie essentielle, reglages de portes et controles preventifs. Travail propre, horaires clairs et prix ferme.",
-        scheduledItem1: "Pack foyer",
-        scheduledItem1Text: "Volets domestiques, petites fuites et ajustements de menuiserie.",
-        scheduledItem2: "Commerces et rideaux motorises",
-        scheduledItem2Text: "Moteurs, glissieres, equilibrage et protections anti-intrusion sans bloquer l'activite.",
-        scheduledItem3: "Controle preventif",
-        scheduledItem3Text: "Checklist rapide des acces, fermetures et points faibles pour eviter l'urgence.",
-        scheduledCta: "Programmer une visite",
-        tagline: "Services generaux pour maison et petit local, avec accompagnement clair et direct.",
-        coverageLabel: "Zone d'intervention",
-        coverageTitle: "Urgences sur Barcelone et alentours; agenda pour le reste.",
-        coverageText: "Arrivee en 30-60 min environ dans un rayon urgent d env. 60 km depuis le Valles Occidental vers Barcelone.",
-        coverageNote: "Hors de ce rayon, on confirme disponibilite et frais de deplacement avant de partir.",
-        processLabel: "Methode",
-        processTitle: "Reponse rapide, prix fixe et horaire engage",
-        processStep1Title: "Contexte d abord",
-        processStep1Text: "Zone et 2 photos par WhatsApp pour evaluer urgence et materiel.",
-        processStep2Title: "Diagnostic + prix ferme",
-        processStep2Text: "On confirme urgent ou programme et on verrouille le prix avant de bouger.",
-        processStep3Title: "Creneau engage et suivi",
-        processStep3Text: "On arrive dans le creneau prevu, on previent si ca change, facture avec garantie.",
-        processCta: "Voir les consignes de contact",
-        whatTitle: "Services essentiels pour logement et commerce",
-        whatText: "On se deplace (trajet facture), on evalue avec vous et on donne un devis ferme sans surprises. On travaille sereinement et bien pour livrer du premier coup; on vise a finir vite sans sacrifier la qualite. Rien n'est fait sans prix convenu: on protege le client, l'entreprise et l'equipe.",
-        item1Title: "Urgences et serrurerie sure",
-        item1Text: "Acces, ouvertures raisonnables, Fichet/multipoints, serrures connectees, grilles, blindeurs, CCTV et etudes de vulnerabilite.",
-        item2Title: "Soudure et renforts",
-        item2Text: "Renforts metalliques, ajustements et fixations sur portes, grilles et structures.",
-        item3Title: "Rideaux de commerce et automatismes",
-        item3Text: "Reparation, glissieres, moteurs, equilibrage et mise au point des fermetures.",
-        item4Title: "Volets domestiques et domotique simple",
-        item4Text: "Sangles, axes, moteurs et configuration simple de telecommande ou app.",
-        item5Title: "Plomberie essentielle",
-        item5Text: "Fuites legeres, vannes, evacuations et pieces de passage, sans surprise.",
-        item6Title: "Reparations et petits travaux",
-        item6Text: "Petites renovations, ajustements de menuiserie et finitions quotidiennes avec soin.",
-        respondTitle: "Pour repondre vite",
-        respondText: "Envoyez par WhatsApp : 1) Ce qui se passe (1 ligne), 2) Zone, 3) Urgence (aujourd'hui / 48h / programme), 4) 2 photos si possible.",
-        tag1: "Astuces de maintenance",
-        tag2: "Bricolage de base",
-        tag3: "Securite a domicile",
-        tag4: "Reparations legeres",
-        tag5: "Zones a faible offre",
-        callCta: "Appeler",
-        navGuarantee: "Garantie",
-        emailBudgetCta: "Email devis",
-        waCta: "WhatsApp",
-        waPrepared: "Envoyer le message prepare",
-        emailCta: "Envoyer un email",
-        waPrefill: "Bonjour Grupo Puigcerver, j'ai besoin d'aide pour [sujet] a [zone], urgence [aujourd'hui/48h/programme].",
-        scheduledWa: "Bonjour Grupo Puigcerver, je veux programmer une visite a [zone] pour volets/plomberie/ajustements. Jour prefere [date], horaire [matin/apres-midi].",
-        quickHomeWa: "Bonjour Grupo Puigcerver, besoin d'une repar du foyer a [zone]: volets/fuite/ajustements. Urgence [aujourd'hui/48h/programme].",
-        quickBizWa: "Bonjour Grupo Puigcerver, rideau de commerce ou automatisme a [zone]. Urgence [aujourd'hui/48h/programme].",
-        quickSecureWa: "Bonjour Grupo Puigcerver, securite et renforts a [zone]: portes/grilles/serrures. Urgence [aujourd'hui/48h/programme].",
-        guaranteeLabel: "Garantie",
-        guaranteeTitle: "Envoyez facture et details pour votre garantie.",
-        guaranteeText: "Ajoutez la facture et decrivez le probleme pour un suivi rapide.",
-        guaranteeShortTitle: "Garantie et support",
-        guaranteeShortText: "Formulaire complet sur la page garantie pour joindre facture et detail. Reponse directe.",
-        guaranteeShortCta: "Aller a la garantie",
-        gNameLabel: "Nom",
-        gEmailLabel: "Email",
-        gPhoneLabel: "Telephone",
-        gInvoiceLabel: "Facture ou reference",
-        gDetailsLabel: "Details",
-        gFileNote: "Ajoutez la facture a l'email qui s'ouvrira apres l'envoi.",
-        gSubmit: "Envoyer garantie",
-        blogLabel: "Blog et cas concrets",
-        blogTitle: "Articles clairs avec chantiers recents, guides et zones.",
-        blogIntro: "Articles courts avec dates, tarifs indicatifs et etapes claires pour decider vite.",
-        blogCard1Title: "Cas recents de serrurerie et rideaux",
-        blogCard1Text: "Interventions 2025 avec avant/apres et solution appliquee.",
-        blogCard2Title: "Guides maison et commerces",
-        blogCard2Text: "Etapes concretes pour volets, plomberie et fermetures automatisees.",
-        blogCard3Title: "Par zones: Barcelone, Valles, cote",
-        blogCard3Text: "Travail et prevention selon quartier, climat et type de batiment.",
-        blog1Title: "Guide maison: volets et plomberie",
-        blog1Text: "Reparations typiques en appartement ou maison: sangles, axes, petites fuites et portes interieures.",
-        blog2Title: "Commerces et rideaux automatiques",
-        blog2Text: "Moteurs, glissieres, anti-intrusion et equilibrage pour ouvrir et fermer sans stress.",
-        blog3Title: "Securite et renforts",
-        blog3Text: "Checklist de vulnerabilite, blindeurs et grilles sans gros travaux.",
-        blog4Title: "Par zones: Barcelone, Valles, cote",
-        blog4Text: "Cas reels et prevention selon quartier, climat et type d'immeuble.",
-        blogReadMore: "Lire l'article",
-        blogCta: "Programmer une visite",
-        securityLabel: "Securite preventive",
-        securityTitle: "Nous evaluons votre bien et comblons les failles.",
-        securityText: "Nous analysons acces, volets et habitudes pour detecter les points faibles avant l'incident. Plan clair avec renforts, domotique simple et bonnes pratiques pour logement ou commerce.",
-        securityItem1: "Diagnostic sur place",
-        securityItem1Text: "Inspection des portes, volets, grilles, serrures et acces secondaires.",
-        securityItem2: "Renforts sans gros travaux",
-        securityItem2Text: "Protections, serrures sures, capteurs discrets et automatisation simple.",
-        securityItem3: "Plan par niveaux",
-        securityItem3Text: "Priorites par risque et budget, actions rapides et suivi.",
-        securityCta: "Demander un audit de securite",
-        securityWaPrefill: "Bonjour Grupo Puigcerver, je souhaite un audit de securite a [zone] : acces, volets et serrures."
-      },
-      ca: {
-        heroLabel: "Servei per a llar i local",
-        heroTitle: "Urgencies i visites programades: serralleria, persianes i arreglos de la llar.",
-        heroText: "Urgencies en 30-60 min i agenda clara per a reformes lleugeres. Truca al 672 737 607 o escriu per WhatsApp ara.",
-        heroContact: "+34 672 737 607 - WhatsApp i trucada directa",
-        heroNote: "Radi aproximat 60 km; fora, confirmacio previa.",
-        quickLabel: "Decideix en 10s",
-        quickTitle: "Tria llar, local o seguretat i escriu directe.",
-        quickHomeTitle: "Arreglos i ajustos de la llar",
-        quickHomeText: "Persianes domestiques, fontaneria essencial i acabats diaris sense gran obra.",
-        quickBizTitle: "Persianes de local i automatismes",
-        quickBizText: "Tancaments comercials, motors, guies i equilibrat per obrir sense fallar.",
-        quickSecureTitle: "Seguretat i reforcos",
-        quickSecureText: "Serralleria segura, reixes, reforcos i revisions rapides per a llar o comerc.",
-        summaryLabel: "Serveis principals",
-        summaryTitle: "Urgencies, visites programades i seguretat amb flux clar.",
-        summaryItem1Title: "Urgencies i serralleria segura",
-        summaryItem1Text: "Obertures cuidades, bombins Fichet/multipunt, panys intel ligents i reforcos nets.",
-        summaryItem2Title: "Persianes i automatismes",
-        summaryItem2Text: "Persianes de llar i local: motors, guies, equilibrat, antiokupa i posada a punt.",
-        summaryItem3Title: "Manteniment i seguretat",
-        summaryItem3Text: "Checklist de riscos, ajustos preventius, reixes i pla de millores per nivells.",
-        summaryServicesCta: "Veure serveis",
-        summarySecurityCta: "Veure seguretat",
-        summaryScheduleCta: "Planificar visita",
-        lockLabel: "Serralleria experta",
-        lockTitle: "Fichet, panys intel·ligents i conversions segons la teva porta.",
-        lockText: "Som serrallers i tecnics en tancaments especials: Fichet, escuts, multipunt, panys mecanics i, si convé, intel·ligents. Fem obertures netes, canvis de bombi, conversions i reforcos sense artificis.",
-        lockItem1: "Especialista Fichet i multipunt",
-        lockItem1Text: "Ajustos fins, conversions i recanvis sense malmetre el marc.",
-        lockItem2: "Panys, escuts i tech opcional",
-        lockItem2Text: "Reforcem panys i escuts mecanics; afegim models clau+app nomes quan aporten i ben configurats.",
-        lockItem3: "Comunitats i accesos",
-        lockItem3Text: "Bombins igualats, control de claus i manteniment.",
-        lockItem4: "Urgent o programat",
-        lockItem4Text: "Obertures raonables i reforcos sense gran obra.",
-        lockCta: "Vull un serraller expert",
-        lockWa: "Hola Grupo Puigcerver, serralleria a [zona]: Fichet/multipunt/intel·ligent/comunitat. Urgencia [avui/48h/programar].",
-        scheduledLabel: "Serveis programats",
-        scheduledTitle: "Arreglos de la llar i manteniment sense presses ni sorpreses.",
-        scheduledText: "Programa cita per a persianes domes, fontaneria essencial, ajustos de portes i revisions preventives. Feina neta, horaris clars i preu tancat.",
-        scheduledItem1: "Pack llar",
-        scheduledItem1Text: "Persianes domestiques, fuites lleus i ajustos de fusteria.",
-        scheduledItem2: "Locals i persianes",
-        scheduledItem2Text: "Motors, guies i equilibrat de tancaments comercials sense aturar el negoci.",
-        scheduledItem3: "Revisions preventives",
-        scheduledItem3Text: "Checklist rapid d'accessos, tancaments i punts febles per evitar urgencies.",
-        scheduledCta: "Planificar visita",
-        tagline: "Serveis generals per a habitatge i petit local amb tracte directe i clar.",
-        coverageLabel: "Zona de treball",
-        coverageTitle: "Urgencies al Barcelones i rodalies; agenda a la resta.",
-        coverageText: "Arribem en 30-60 min dins d un radi urgent aproximat de 60 km des del Valles Occidental cap a Barcelona.",
-        coverageNote: "Fora del radi confirmem disponibilitat i cost de desplacament abans de sortir.",
-        processLabel: "Metode",
-        processTitle: "Resposta rapida, preu tancat i hora compromesa",
-        processStep1Title: "Contacte amb context",
-        processStep1Text: "Zona i 2 fotos per WhatsApp per mesurar urgencia i materials.",
-        processStep2Title: "Diagnostic + preu tancat",
-        processStep2Text: "Confirmem urgent o cita i tanquem import abans de moure ns.",
-        processStep3Title: "Horari compromes i seguiment",
-        processStep3Text: "Arribem en la franja acordada, avisem si canvia res i deixem factura amb garantia.",
-        processCta: "Veure instruccions de contacte",
-        whatTitle: "Serveis clau per a habitatge i local",
-        whatText: "Ens desplacem (no es gratuit), valorem amb tu i donem pressupost tancat sense sorpreses. Treballem amb calma i ofici per fer-ho be a la primera; volem acabar aviat sense sacrificar qualitat. Res es fa sense preu pactat: cuidem el client, l'empresa i l'equip.",
-        item1Title: "Urgencies i serralleria segura",
-        item1Text: "Accessos, obertures raonables, Fichet/multipunt, panys intel·ligents, reixes, escuts, CCTV i estudis de vulnerabilitat.",
-        item2Title: "Soldadura i reforcos",
-        item2Text: "Reforcos metalics, ajustos i fixacions en portes, reixes i estructures.",
-        item3Title: "Persianes de local i automatismes",
-        item3Text: "Reparacio, guies, motors, equilibrat i posada a punt de tancaments comercials.",
-        item4Title: "Persianes domestiques i domotica",
-        item4Text: "Cintes, eixos, motors i configuracio senzilla de comandament o app.",
-        item5Title: "Fontaneria essencial",
-        item5Text: "Fuites lleus, claus, desguassos i peces de pas sense ensurts.",
-        item6Title: "Reformes i arreglos de la llar",
-        item6Text: "Petites reformes, ajustos de fusteria i acabats diaris amb bon tracte.",
-        respondTitle: "Per respondre rapid",
-        respondText: "Envia per WhatsApp: 1) Que passa (1 frase), 2) Zona, 3) Urgencia (avui / 48h / programar), 4) 2 fotos si pots.",
-        tag1: "Trucs de manteniment",
-        tag2: "Bricolatge basic",
-        tag3: "Seguretat a casa",
-        tag4: "Reparacions i reformes lleugeres",
-        tag5: "Zones amb poca oferta",
-        callCta: "Trucar ara",
-        navGuarantee: "Garantia",
-        emailBudgetCta: "Email pressupost",
-        waCta: "WhatsApp ara",
-        waPrepared: "Enviar missatge preparat",
-        emailCta: "Enviar email",
-        waPrefill: "Hola Grupo Puigcerver, necessito ajuda amb [tema] a [zona], urgencia [avui/48h/programar].",
-        scheduledWa: "Hola Grupo Puigcerver, vull programar visita a [zona] per a persianes/fontaneria/ajustos. Dia preferit [data], franja [mati/tarda].",
-        quickHomeWa: "Hola Grupo Puigcerver, arreglo de la llar a [zona]: persianes/fuites/ajustos. Urgencia [avui/48h/programar].",
-        quickBizWa: "Hola Grupo Puigcerver, persiana de local o automatismo a [zona]. Urgencia [avui/48h/programar].",
-        quickSecureWa: "Hola Grupo Puigcerver, seguretat i reforcos a [zona]: portes/reixes/panys. Urgencia [avui/48h/programar].",
-        guaranteeLabel: "Garantia",
-        guaranteeTitle: "Envia factura i detall per a la garantia.",
-        guaranteeText: "Adjunta la factura i descriu el problema per fer seguiment rapid.",
-        guaranteeShortTitle: "Garantia i suport",
-        guaranteeShortText: "Formulari complet a la pagina de garantia per adjuntar factura i detall. Resposta sense voltes.",
-        guaranteeShortCta: "Anar a garantia",
-        gNameLabel: "Nom",
-        gEmailLabel: "Email",
-        gPhoneLabel: "Telefon",
-        gInvoiceLabel: "Factura o referencia",
-        gDetailsLabel: "Detall",
-        gFileNote: "Adjunta la factura al correu que s'obriran en enviar.",
-        gSubmit: "Enviar garantia",
-        blogLabel: "Bloc i casos reals",
-        blogTitle: "Articles clars amb feines recents, guies i zones.",
-        blogIntro: "Peces curtes amb dates, preus orientatius i passos clars per decidir rapid.",
-        blogCard1Title: "Casos recents de serralleria i persianes",
-        blogCard1Text: "Feines 2025 amb abans/despres i solucio aplicada.",
-        blogCard2Title: "Guies per a llar i locals",
-        blogCard2Text: "Passos accionables per persianes, fontaneria i automatismes.",
-        blogCard3Title: "Per zones: Barcelona, Valles, costa",
-        blogCard3Text: "Treball i prevencio segons barri, clima i tipus de finca.",
-        blog1Title: "Barcelona ciutat: accessos i tancaments",
-        blog1Text: "Portes antiokupa, persianes de local i reforcos en finques antigues sense obra gran.",
-        blog2Title: "Valles Occidental: llars i comunitats",
-        blog2Text: "Revisions de seguretat, ajustos de persianes domestiques i soldadura lleugera en accessos.",
-        blog3Title: "Maresme: tancaments exposats a la sal",
-        blog3Text: "Manteniment preventiu, canvi de motors i proteccio anticorrosio en persianes.",
-        blog4Title: "Baix Llobregat: locals i naus",
-        blog4Text: "Automatismes, equilibrat de tancaments i revisions rapides de vulnerabilitats.",
-        blogReadMore: "Llegir article",
-        blogCta: "Vull planificar visita",
-        securityLabel: "Seguretat preventiva",
-        securityTitle: "Avaluem el teu immoble i tanquem les bretxes.",
-        securityText: "Revisem accessos, tancaments i rutines per detectar punts febles abans que fallin. Lliurem un pla clar amb reforcos, domotica senzilla i bones practiques per a llar o comerç.",
-        securityItem1: "Diagnosi in situ",
-        securityItem1Text: "Inspeccio de portes, persianes, reixes, panys i accessos secundaris.",
-        securityItem2: "Reforcos sense gran obra",
-        securityItem2Text: "Escuts, serralleria segura, sensors discrets i automatismes basics.",
-        securityItem3: "Pla per nivells",
-        securityItem3Text: "Prioritats per risc i pressupost, amb accions rapides i seguiment.",
-        securityCta: "Demanar revisio de seguretat",
-        securityWaPrefill: "Hola Grupo Puigcerver, vull una revisio de seguretat a [zona]: accessos, persianes i panys."
-      }
-    };
-
-    const textNodes = document.querySelectorAll("[data-i18n]");
-    const langToggle = document.getElementById("lang-toggle");
-    const langMenu = document.getElementById("lang-menu");
-    const langOptions = document.querySelectorAll(".lang-option");
-    const langFlag = document.getElementById("lang-current-flag");
-    const langLabel = document.getElementById("lang-current-label");
-    const waButtons = [document.getElementById("cta-whatsapp"), document.getElementById("cta-whatsapp-hero"), document.getElementById("cta-whatsapp-prep")];
-    const quickButtons = document.querySelectorAll("[data-prefill]");
-    const securityBtn = document.getElementById("cta-security");
-    let currentLang = "es";
-    const langFlags = { es: "🇪🇸", en: "🇬🇧", fr: "🇫🇷", ca: "🇨🇦" };
-
-    function applyLang(lang) {
-      currentLang = lang;
-      const t = translations[lang] || translations.es;
-      textNodes.forEach(node => {
-        const key = node.getAttribute("data-i18n");
-        if (t[key]) node.innerHTML = t[key];
-      });
-      const encoded = encodeURIComponent(t.waPrefill);
-      waButtons.forEach(btn => {
-        if (btn) btn.href = `https://wa.me/34672737607?text=${encoded}`;
-        const labelNode = btn ? btn.querySelector(".btn-label[data-i18n]") : null;
-        if (labelNode) labelNode.textContent = t[labelNode.dataset.i18n] || labelNode.textContent;
-      });
-      quickButtons.forEach(btn => {
-        if (!btn) return;
-        const key = btn.getAttribute("data-prefill");
-        const msg = key ? t[key] : null;
-        const text = msg || t.waPrefill;
-        btn.href = `https://wa.me/34672737607?text=${encodeURIComponent(text)}`;
-        const labelNode = btn.querySelector(".btn-label[data-i18n]");
-        if (labelNode && t[labelNode.dataset.i18n]) labelNode.textContent = t[labelNode.dataset.i18n];
-      });
-      if (securityBtn) {
-        const secText = encodeURIComponent(t.securityWaPrefill);
-        securityBtn.href = `https://wa.me/34672737607?text=${secText}`;
-        securityBtn.textContent = t.securityCta;
-      }
-      langOptions.forEach(btn => btn.classList.toggle("active", btn.dataset.lang === lang));
-      if (langFlag) langFlag.textContent = langFlags[lang] || "🌐";
-      if (langLabel) langLabel.textContent = lang.toUpperCase();
-      if (langMenu) {
-        langMenu.hidden = true;
-        if (langToggle) langToggle.setAttribute("aria-expanded", "false");
-      }
-      document.documentElement.lang = lang;
-          }
-
-    langOptions.forEach(btn => btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      applyLang(btn.dataset.lang);
-    }));
-    if (langToggle && langMenu) {
-      langToggle.addEventListener("click", () => {
-        const isOpen = langMenu.hidden === false;
-        langMenu.hidden = isOpen;
-        langToggle.setAttribute("aria-expanded", String(!isOpen));
-      });
-      document.addEventListener("click", e => {
-        if (!langMenu.hidden && !langMenu.contains(e.target) && !langToggle.contains(e.target)) {
-          langMenu.hidden = true;
-          langToggle.setAttribute("aria-expanded", "false");
-        }
-      });
-      document.addEventListener("keydown", e => {
-        if (e.key === "Escape" && !langMenu.hidden) {
-          langMenu.hidden = true;
-          langToggle.setAttribute("aria-expanded", "false");
-        }
-      });
-    }
-    const guaranteeForm = document.getElementById("guarantee-form");
-    if (guaranteeForm) {
-      guaranteeForm.addEventListener("submit", e => {
-        e.preventDefault();
-        const name = document.getElementById("g-name").value || "";
-        const email = document.getElementById("g-email").value || "";
-        const phone = document.getElementById("g-phone").value || "";
-        const details = document.getElementById("g-details").value || "";
-        const invoiceInput = document.getElementById("g-invoice");
-        const invoice = invoiceInput && invoiceInput.value ? invoiceInput.value.split("\\").pop() : "";
-        const subject = `Garantia - ${name || "cliente"}`;
-        const body = `Nombre: ${name}\\nEmail: ${email}\\nTelefono: ${phone}\\nFactura/archivo: ${invoice || "adjuntare manualmente"}\\nDetalle: ${details}`;
-        const mailto = `mailto:grupopuigcerver@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        window.location.href = mailto;
-      });
-    }
-    document.getElementById("y").textContent = new Date().getFullYear();
-    applyLang("es");
-          </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Grupo Puigcerver",
-    "url": "https://grupopuigcerver.github.io/",
-    "telephone": "+34 672 737 607",
-    "email": "grupopuigcerver@gmail.com",
-    "areaServed": ["Barcelona", "Valles Occidental", "Maresme", "Baix Llobregat", "Catalunya"],
-    "description": "Cerrajeria, persianas, arreglos del hogar y mantenimiento programado. Urgencias en Barcelones y Valles; visitas concertadas en Catalunya.",
-    "sameAs": ["https://wa.me/34672737607"]
-  }
-  </script>
+  <footer class="footer">
+    <p>© 2026 Grupo Puigcerver – Cerrajería, persianas, soldadura y seguridad. Tel.: +34 672 737 607 · Email: <a href="mailto:grupopuigcerver@gmail.com">grupopuigcerver@gmail.com</a></p>
+  </footer>
 </body>
 </html>
-
